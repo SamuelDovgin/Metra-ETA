@@ -12,18 +12,31 @@ struct HomeView: View {
 
     var body: some View {
         NavigationStack {
-            ScrollView {
-                VStack(spacing: 20) {
-                    stationCard
-                    ForEach(viewModel.visibleTrackedTrains) { trackedTrain in
-                        trackingCard(trackedTrain)
-                    }
-                    feedNotice
-                    trainBrowserLink
-                    arrivalsSection
+            List {
+                stationCard
+                    .homeListRow()
+
+                ForEach(viewModel.visibleTrackedTrains) { trackedTrain in
+                    trackingCard(trackedTrain)
+                        .homeListRow()
+                        .swipeActions(edge: .trailing, allowsFullSwipe: true) {
+                            Button(role: .destructive) {
+                                viewModel.stopTracking(trackedTrain.id)
+                            } label: {
+                                Label("Delete", systemImage: "trash")
+                            }
+                        }
                 }
-                .padding()
+
+                feedNotice
+                    .homeListRow()
+                trainBrowserLink
+                    .homeListRow()
+                arrivalsSection
+                    .homeListRow()
             }
+            .listStyle(.plain)
+            .scrollContentBackground(.hidden)
             .background(Color(.systemGroupedBackground))
             .navigationTitle("Metra ETA")
             .toolbar {
@@ -292,6 +305,16 @@ struct HomeView: View {
             get: { viewModel.errorMessage != nil },
             set: { if !$0 { viewModel.clearError() } }
         )
+    }
+}
+
+private extension View {
+    func homeListRow() -> some View {
+        listRowInsets(
+            EdgeInsets(top: 10, leading: 16, bottom: 10, trailing: 16)
+        )
+        .listRowSeparator(.hidden)
+        .listRowBackground(Color.clear)
     }
 }
 
