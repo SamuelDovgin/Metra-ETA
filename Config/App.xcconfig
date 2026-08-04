@@ -1,0 +1,4 @@
+// Safe defaults checked into the project. Local.xcconfig is optional and ignored.
+METRA_API_KEY =
+#include? "Local.xcconfig"
+

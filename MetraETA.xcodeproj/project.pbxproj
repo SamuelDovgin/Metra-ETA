@@ -1,0 +1,701 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01ADCC9678C9FBD0233E6AA7 /* TrackedTrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F180E29F469B46A768F3825 /* TrackedTrain.swift */; };
+		1196EBA77878B97014A40450 /* MetraETALiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC7200DFA2D11CA506044BE1 /* MetraETALiveActivity.swift */; };
+		148C554AA230B761E20BCB7E /* MetraFeedClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4666B5A1983A9FF1A93E93C /* MetraFeedClient.swift */; };
+		2A6550406362C5DD2357A6E0 /* RealtimeTripUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5137C9626DF00F13D8DEC10 /* RealtimeTripUpdate.swift */; };
+		425D3A0FC6D84AEE50CACEC9 /* MetraETALiveActivityBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B70A40E580C16993F671E5F1 /* MetraETALiveActivityBundle.swift */; };
+		43ED9E8F5499B74717CCF9CB /* ArrivalActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F92B0B964CD1F2B25DD66AA /* ArrivalActivityAttributes.swift */; };
+		504DF31593C637AC955CFE94 /* MetraFeedError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5427911B0BD6D9E997D67229 /* MetraFeedError.swift */; };
+		54F6347722783AFAB4F2D64D /* ArrivalRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F536105E20E847A993D4B7E1 /* ArrivalRepository.swift */; };
+		55106CEECB2F66B88E1A780D /* FeedAvailability.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB8C457926FF45611A55788C /* FeedAvailability.swift */; };
+		578FF5E58BFAF0192E43ADA9 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EDD96FB2C01D5E13EE442CA /* HomeViewModel.swift */; };
+		7E3A330EDA1ECE2B94295D60 /* MetraLine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6BBD7B49CD826030990F5F3 /* MetraLine.swift */; };
+		8B835FCC885C787A64642F5F /* TrainArrival.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA23FC241F623C83C76CBA64 /* TrainArrival.swift */; };
+		8BB0DE83C2333B5BBD83008E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0612DDDDB21AC59F98150B8A /* Assets.xcassets */; };
+		8D2EBD1D519741EC2A0FBD20 /* ArrivalActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F92B0B964CD1F2B25DD66AA /* ArrivalActivityAttributes.swift */; };
+		8E6F32454AA0634247E65EDC /* TripPreference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CDC6ED2F1197F76A95279ED /* TripPreference.swift */; };
+		8F04F7523595F50B73C8D98E /* ActivityStatusViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD42B54DA8EB36B578D82A66 /* ActivityStatusViews.swift */; };
+		8F806FB5445CA11F20A1D989 /* MetraRealtimeDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 848BF0F5B7D27147081ED491 /* MetraRealtimeDecoder.swift */; };
+		97E5DA9DDC8B9A9557AEC579 /* MetraAPIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0074AE494D9F7908B4E99F /* MetraAPIConfiguration.swift */; };
+		A0F5F7D555C9BAEF717A58FF /* HTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFF64854021B2AE3C4FD320D /* HTTPClient.swift */; };
+		A619E963E1C1292493067A92 /* MetraETAApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78DD31CA58A749163C0AA397 /* MetraETAApp.swift */; };
+		B5644066A9D03F7A724E2E18 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E384F69EAC2E52C15FA9A73 /* HomeView.swift */; };
+		C857CC43A89E3F7E424C232E /* Station.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBB1E7F1F872D324330EE2D3 /* Station.swift */; };
+		E0F1AD22E16877A00FD772B0 /* MetraETALiveActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 40B5A0BF68552A054C7C73A9 /* MetraETALiveActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F270E6AAE325E0391A5AF284 /* ActivityStatusViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD42B54DA8EB36B578D82A66 /* ActivityStatusViews.swift */; };
+		F40B0EA4654474DE3446DD45 /* MetraFeedClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D7ED9097D9C75E40232ED4B /* MetraFeedClientTests.swift */; };
+		F50A295B3C77242F2CC6626F /* TripPreferenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 733A676CB8CA228E8B08DAF5 /* TripPreferenceTests.swift */; };
+		FAE8E230B06533EC78474FF9 /* MetraRealtimeDecoderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0B8B53B9702AAE6AD2573A /* MetraRealtimeDecoderTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		05AFF5C6E983145AA31449C9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7BCAEDA0E40DB02DEB56E299 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E9746A03D4B2DA654316BF5B;
+			remoteInfo = MetraETALiveActivity;
+		};
+		12D70E50A5AD49F43081A220 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7BCAEDA0E40DB02DEB56E299 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C91FD30489C873FCE040B7F3;
+			remoteInfo = MetraETA;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8C036D5E9FA77487E3E50F20 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E0F1AD22E16877A00FD772B0 /* MetraETALiveActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0612DDDDB21AC59F98150B8A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		33153676089493BA816F532D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3F180E29F469B46A768F3825 /* TrackedTrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackedTrain.swift; sourceTree = "<group>"; };
+		40B5A0BF68552A054C7C73A9 /* MetraETALiveActivity.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MetraETALiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5427911B0BD6D9E997D67229 /* MetraFeedError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetraFeedError.swift; sourceTree = "<group>"; };
+		71F518BAF7B8462C78CBEF27 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
+		733A676CB8CA228E8B08DAF5 /* TripPreferenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripPreferenceTests.swift; sourceTree = "<group>"; };
+		74AFBE0ED7BA8EC609884A64 /* MetraETA.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MetraETA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		78DD31CA58A749163C0AA397 /* MetraETAApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetraETAApp.swift; sourceTree = "<group>"; };
+		7CDC6ED2F1197F76A95279ED /* TripPreference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripPreference.swift; sourceTree = "<group>"; };
+		7E384F69EAC2E52C15FA9A73 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		7F92B0B964CD1F2B25DD66AA /* ArrivalActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrivalActivityAttributes.swift; sourceTree = "<group>"; };
+		848BF0F5B7D27147081ED491 /* MetraRealtimeDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetraRealtimeDecoder.swift; sourceTree = "<group>"; };
+		8D7ED9097D9C75E40232ED4B /* MetraFeedClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetraFeedClientTests.swift; sourceTree = "<group>"; };
+		9EDD96FB2C01D5E13EE442CA /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		A4666B5A1983A9FF1A93E93C /* MetraFeedClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetraFeedClient.swift; sourceTree = "<group>"; };
+		AC0074AE494D9F7908B4E99F /* MetraAPIConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetraAPIConfiguration.swift; sourceTree = "<group>"; };
+		B70A40E580C16993F671E5F1 /* MetraETALiveActivityBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetraETALiveActivityBundle.swift; sourceTree = "<group>"; };
+		C5137C9626DF00F13D8DEC10 /* RealtimeTripUpdate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeTripUpdate.swift; sourceTree = "<group>"; };
+		DA23FC241F623C83C76CBA64 /* TrainArrival.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainArrival.swift; sourceTree = "<group>"; };
+		DD42B54DA8EB36B578D82A66 /* ActivityStatusViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityStatusViews.swift; sourceTree = "<group>"; };
+		E6BBD7B49CD826030990F5F3 /* MetraLine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetraLine.swift; sourceTree = "<group>"; };
+		EB41DE1A714732D4CB40108B /* MetraETATests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MetraETATests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EB8C457926FF45611A55788C /* FeedAvailability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedAvailability.swift; sourceTree = "<group>"; };
+		EBB1E7F1F872D324330EE2D3 /* Station.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Station.swift; sourceTree = "<group>"; };
+		EE0B8B53B9702AAE6AD2573A /* MetraRealtimeDecoderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetraRealtimeDecoderTests.swift; sourceTree = "<group>"; };
+		F13A69999B4C6E0148C95BF3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F536105E20E847A993D4B7E1 /* ArrivalRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrivalRepository.swift; sourceTree = "<group>"; };
+		FC7200DFA2D11CA506044BE1 /* MetraETALiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetraETALiveActivity.swift; sourceTree = "<group>"; };
+		FFF64854021B2AE3C4FD320D /* HTTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPClient.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		02AEC4DC16014F58949FFD69 /* MetraETA */ = {
+			isa = PBXGroup;
+			children = (
+				78DD31CA58A749163C0AA397 /* MetraETAApp.swift */,
+				78E09F0AD8D7C2B97711FD5F /* Features */,
+				994E5E62E2CA2388906920F7 /* Models */,
+				9580BD9B79520AC15E7FA11D /* Networking */,
+				80F9C9CC933D3A60D8DA0680 /* Repositories */,
+				86268BCAD99B2EC2FA79E2F9 /* Resources */,
+				434242A407EB93074C8101FF /* Supporting */,
+			);
+			path = MetraETA;
+			sourceTree = "<group>";
+		};
+		1F308B71DE36EECDED95F505 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				71F518BAF7B8462C78CBEF27 /* App.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		434242A407EB93074C8101FF /* Supporting */ = {
+			isa = PBXGroup;
+			children = (
+				33153676089493BA816F532D /* Info.plist */,
+			);
+			path = Supporting;
+			sourceTree = "<group>";
+		};
+		49A75A8150CD7E4EB57762F6 /* MetraETALiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				F13A69999B4C6E0148C95BF3 /* Info.plist */,
+				FC7200DFA2D11CA506044BE1 /* MetraETALiveActivity.swift */,
+				B70A40E580C16993F671E5F1 /* MetraETALiveActivityBundle.swift */,
+			);
+			path = MetraETALiveActivity;
+			sourceTree = "<group>";
+		};
+		54D56A8151E45EF672CB0D65 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				DD42B54DA8EB36B578D82A66 /* ActivityStatusViews.swift */,
+				7F92B0B964CD1F2B25DD66AA /* ArrivalActivityAttributes.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		6B6D17F504765890A8356EC7 = {
+			isa = PBXGroup;
+			children = (
+				1F308B71DE36EECDED95F505 /* Config */,
+				02AEC4DC16014F58949FFD69 /* MetraETA */,
+				49A75A8150CD7E4EB57762F6 /* MetraETALiveActivity */,
+				E039EFC86D41E3B5570F3DD6 /* MetraETATests */,
+				54D56A8151E45EF672CB0D65 /* Shared */,
+				A11FF5B3B1830C371C9D748C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		78E09F0AD8D7C2B97711FD5F /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				ABCFF1532334AC7BF86BC31B /* Home */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		80F9C9CC933D3A60D8DA0680 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				F536105E20E847A993D4B7E1 /* ArrivalRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		86268BCAD99B2EC2FA79E2F9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0612DDDDB21AC59F98150B8A /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9580BD9B79520AC15E7FA11D /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				FFF64854021B2AE3C4FD320D /* HTTPClient.swift */,
+				AC0074AE494D9F7908B4E99F /* MetraAPIConfiguration.swift */,
+				A4666B5A1983A9FF1A93E93C /* MetraFeedClient.swift */,
+				5427911B0BD6D9E997D67229 /* MetraFeedError.swift */,
+				848BF0F5B7D27147081ED491 /* MetraRealtimeDecoder.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		994E5E62E2CA2388906920F7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				EB8C457926FF45611A55788C /* FeedAvailability.swift */,
+				E6BBD7B49CD826030990F5F3 /* MetraLine.swift */,
+				C5137C9626DF00F13D8DEC10 /* RealtimeTripUpdate.swift */,
+				EBB1E7F1F872D324330EE2D3 /* Station.swift */,
+				3F180E29F469B46A768F3825 /* TrackedTrain.swift */,
+				DA23FC241F623C83C76CBA64 /* TrainArrival.swift */,
+				7CDC6ED2F1197F76A95279ED /* TripPreference.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A11FF5B3B1830C371C9D748C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				74AFBE0ED7BA8EC609884A64 /* MetraETA.app */,
+				40B5A0BF68552A054C7C73A9 /* MetraETALiveActivity.appex */,
+				EB41DE1A714732D4CB40108B /* MetraETATests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ABCFF1532334AC7BF86BC31B /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				7E384F69EAC2E52C15FA9A73 /* HomeView.swift */,
+				9EDD96FB2C01D5E13EE442CA /* HomeViewModel.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		E039EFC86D41E3B5570F3DD6 /* MetraETATests */ = {
+			isa = PBXGroup;
+			children = (
+				8D7ED9097D9C75E40232ED4B /* MetraFeedClientTests.swift */,
+				EE0B8B53B9702AAE6AD2573A /* MetraRealtimeDecoderTests.swift */,
+				733A676CB8CA228E8B08DAF5 /* TripPreferenceTests.swift */,
+			);
+			path = MetraETATests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C91FD30489C873FCE040B7F3 /* MetraETA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCF5BCFA7B9B65A544C08778 /* Build configuration list for PBXNativeTarget "MetraETA" */;
+			buildPhases = (
+				B274617C0184820AA7DB9C2B /* Sources */,
+				0442677C85F3A4AADDCEACCE /* Resources */,
+				8C036D5E9FA77487E3E50F20 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F234F7B545F3275113225825 /* PBXTargetDependency */,
+			);
+			name = MetraETA;
+			packageProductDependencies = (
+			);
+			productName = MetraETA;
+			productReference = 74AFBE0ED7BA8EC609884A64 /* MetraETA.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E1D39258E965E14A7D7DD055 /* MetraETATests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10EE0028DC1B75BBA57FD719 /* Build configuration list for PBXNativeTarget "MetraETATests" */;
+			buildPhases = (
+				54726C0A1EDC50FA5BB6C5E2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7418DB32BCCD19BA448D88CB /* PBXTargetDependency */,
+			);
+			name = MetraETATests;
+			packageProductDependencies = (
+			);
+			productName = MetraETATests;
+			productReference = EB41DE1A714732D4CB40108B /* MetraETATests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E9746A03D4B2DA654316BF5B /* MetraETALiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0CAE8DD9B7FB22A688E1F2D2 /* Build configuration list for PBXNativeTarget "MetraETALiveActivity" */;
+			buildPhases = (
+				FB14A35FB644BDD46AD2A7AD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MetraETALiveActivity;
+			packageProductDependencies = (
+			);
+			productName = MetraETALiveActivity;
+			productReference = 40B5A0BF68552A054C7C73A9 /* MetraETALiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7BCAEDA0E40DB02DEB56E299 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					C91FD30489C873FCE040B7F3 = {
+						DevelopmentTeam = S536FL8HB8;
+						ProvisioningStyle = Automatic;
+					};
+					E1D39258E965E14A7D7DD055 = {
+						DevelopmentTeam = S536FL8HB8;
+						ProvisioningStyle = Automatic;
+					};
+					E9746A03D4B2DA654316BF5B = {
+						DevelopmentTeam = S536FL8HB8;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 872371DB861A5BA16E007287 /* Build configuration list for PBXProject "MetraETA" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6B6D17F504765890A8356EC7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A11FF5B3B1830C371C9D748C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C91FD30489C873FCE040B7F3 /* MetraETA */,
+				E9746A03D4B2DA654316BF5B /* MetraETALiveActivity */,
+				E1D39258E965E14A7D7DD055 /* MetraETATests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0442677C85F3A4AADDCEACCE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8BB0DE83C2333B5BBD83008E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		54726C0A1EDC50FA5BB6C5E2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F40B0EA4654474DE3446DD45 /* MetraFeedClientTests.swift in Sources */,
+				FAE8E230B06533EC78474FF9 /* MetraRealtimeDecoderTests.swift in Sources */,
+				F50A295B3C77242F2CC6626F /* TripPreferenceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B274617C0184820AA7DB9C2B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F270E6AAE325E0391A5AF284 /* ActivityStatusViews.swift in Sources */,
+				43ED9E8F5499B74717CCF9CB /* ArrivalActivityAttributes.swift in Sources */,
+				54F6347722783AFAB4F2D64D /* ArrivalRepository.swift in Sources */,
+				55106CEECB2F66B88E1A780D /* FeedAvailability.swift in Sources */,
+				A0F5F7D555C9BAEF717A58FF /* HTTPClient.swift in Sources */,
+				B5644066A9D03F7A724E2E18 /* HomeView.swift in Sources */,
+				578FF5E58BFAF0192E43ADA9 /* HomeViewModel.swift in Sources */,
+				97E5DA9DDC8B9A9557AEC579 /* MetraAPIConfiguration.swift in Sources */,
+				A619E963E1C1292493067A92 /* MetraETAApp.swift in Sources */,
+				148C554AA230B761E20BCB7E /* MetraFeedClient.swift in Sources */,
+				504DF31593C637AC955CFE94 /* MetraFeedError.swift in Sources */,
+				7E3A330EDA1ECE2B94295D60 /* MetraLine.swift in Sources */,
+				8F806FB5445CA11F20A1D989 /* MetraRealtimeDecoder.swift in Sources */,
+				2A6550406362C5DD2357A6E0 /* RealtimeTripUpdate.swift in Sources */,
+				C857CC43A89E3F7E424C232E /* Station.swift in Sources */,
+				01ADCC9678C9FBD0233E6AA7 /* TrackedTrain.swift in Sources */,
+				8B835FCC885C787A64642F5F /* TrainArrival.swift in Sources */,
+				8E6F32454AA0634247E65EDC /* TripPreference.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB14A35FB644BDD46AD2A7AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F04F7523595F50B73C8D98E /* ActivityStatusViews.swift in Sources */,
+				8D2EBD1D519741EC2A0FBD20 /* ArrivalActivityAttributes.swift in Sources */,
+				1196EBA77878B97014A40450 /* MetraETALiveActivity.swift in Sources */,
+				425D3A0FC6D84AEE50CACEC9 /* MetraETALiveActivityBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7418DB32BCCD19BA448D88CB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C91FD30489C873FCE040B7F3 /* MetraETA */;
+			targetProxy = 12D70E50A5AD49F43081A220 /* PBXContainerItemProxy */;
+		};
+		F234F7B545F3275113225825 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E9746A03D4B2DA654316BF5B /* MetraETALiveActivity */;
+			targetProxy = 05AFF5C6E983145AA31449C9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0384D810DBF88D2C4DD086D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.samueldovgin.metraeta.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MetraETA.app/MetraETA";
+			};
+			name = Release;
+		};
+		0677F6804E4C1B5B20588289 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = S536FL8HB8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1F3D923A410D4946DBE3D699 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F518BAF7B8462C78CBEF27 /* App.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = MetraETA/Supporting/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.samueldovgin.metraeta;
+				PRODUCT_NAME = MetraETA;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		2DDDFA981C171983DE8567C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = MetraETALiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.samueldovgin.metraeta.liveactivity;
+				PRODUCT_NAME = MetraETALiveActivity;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2F2AB01FEB46E0949AEAD52E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = S536FL8HB8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7A00E5EBE13FEFFE0400D120 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = MetraETALiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.samueldovgin.metraeta.liveactivity;
+				PRODUCT_NAME = MetraETALiveActivity;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9A03F690DB3C5E842E7A492A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F518BAF7B8462C78CBEF27 /* App.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = MetraETA/Supporting/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.samueldovgin.metraeta;
+				PRODUCT_NAME = MetraETA;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B6E10AC65F3BAABA5EF7BCD8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.samueldovgin.metraeta.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MetraETA.app/MetraETA";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0CAE8DD9B7FB22A688E1F2D2 /* Build configuration list for PBXNativeTarget "MetraETALiveActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A00E5EBE13FEFFE0400D120 /* Debug */,
+				2DDDFA981C171983DE8567C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		10EE0028DC1B75BBA57FD719 /* Build configuration list for PBXNativeTarget "MetraETATests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6E10AC65F3BAABA5EF7BCD8 /* Debug */,
+				0384D810DBF88D2C4DD086D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		872371DB861A5BA16E007287 /* Build configuration list for PBXProject "MetraETA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0677F6804E4C1B5B20588289 /* Debug */,
+				2F2AB01FEB46E0949AEAD52E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DCF5BCFA7B9B65A544C08778 /* Build configuration list for PBXNativeTarget "MetraETA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A03F690DB3C5E842E7A492A /* Debug */,
+				1F3D923A410D4946DBE3D699 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7BCAEDA0E40DB02DEB56E299 /* Project object */;
+}

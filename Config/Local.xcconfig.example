@@ -1,0 +1,4 @@
+// Copy this file to Local.xcconfig after your Metra API key arrives.
+// Local.xcconfig is ignored by git.
+METRA_API_KEY =
+

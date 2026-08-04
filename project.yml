@@ -1,0 +1,74 @@
+name: MetraETA
+options:
+  bundleIdPrefix: com.samueldovgin
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: S536FL8HB8
+    CODE_SIGN_STYLE: Automatic
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 0.1.0
+configs:
+  Debug: debug
+  Release: release
+targets:
+  MetraETA:
+    type: application
+    platform: iOS
+    configFiles:
+      Debug: Config/App.xcconfig
+      Release: Config/App.xcconfig
+    sources:
+      - path: MetraETA
+      - path: Shared
+    resources:
+      - path: MetraETA/Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.samueldovgin.metraeta
+        PRODUCT_NAME: MetraETA
+        INFOPLIST_FILE: MetraETA/Supporting/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: YES
+        TARGETED_DEVICE_FAMILY: 1
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+    dependencies:
+      - target: MetraETALiveActivity
+  MetraETALiveActivity:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: MetraETALiveActivity
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.samueldovgin.metraeta.liveactivity
+        PRODUCT_NAME: MetraETALiveActivity
+        INFOPLIST_FILE: MetraETALiveActivity/Info.plist
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+  MetraETATests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: MetraETATests
+    dependencies:
+      - target: MetraETA
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.samueldovgin.metraeta.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  MetraETA:
+    build:
+      targets:
+        MetraETA: all
+        MetraETALiveActivity: all
+        MetraETATests: [test]
+    test:
+      targets:
+        - MetraETATests

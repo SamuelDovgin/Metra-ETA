@@ -1,0 +1,15 @@
+.DS_Store
+DerivedData*/
+.build/
+build/
+*.xcuserstate
+xcuserdata/
+Config/Local.xcconfig
+
+# Local environment and credential files
+.env
+.env.*
+!.env.example
+*.p12
+*.pem
+*.mobileprovision
